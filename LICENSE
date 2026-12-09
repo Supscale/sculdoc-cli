@@ -1,0 +1,44 @@
+Sculdoc CLI License
+
+Copyright (c) 2026 Supscale. All rights reserved.
+
+Sculdoc CLI ("the Software") is proprietary software of Supscale, made available free of charge
+under the terms below. It is not open source software.
+
+1. Grant. Subject to these terms, Supscale grants you a free, non-exclusive, non-transferable,
+   revocable, worldwide license to install, copy and run the Software, in the form distributed by
+   Supscale, to use the Sculdoc service from a terminal, a script or an AI agent (MCP server), including for commercial purposes, on your own machines, in your continuous
+   integration pipelines and in automated or AI-assisted workflows.
+
+2. Redistribution. You may redistribute unmodified copies of the Software only as part of your own
+   internal tooling (for example a container image, a CI cache or a developer setup script), with
+   this license file, and not as a standalone product.
+
+3. Restrictions. Except as expressly permitted by applicable law, you may not: (a) modify, adapt,
+   translate or create derivative works of the Software; (b) decompile, reverse engineer or
+   disassemble it; (c) extract, copy or reuse any part of its code in other software; (d) sell,
+   rent, lease or sublicense it; (e) use it to build or operate a product or service that competes
+   with Sculdoc; (f) remove or alter any proprietary notice.
+
+4. Sculdoc service. Your use of the Sculdoc service through the Software is governed by the terms
+   of service of Sculdoc (https://sculdoc.com/legal), not by this license.
+
+5. Third-party components. The Software includes open source components, each licensed under its
+   own terms, which prevail for that component. They are listed with their licenses in the file
+   THIRD_PARTY_NOTICES.md distributed with the Software.
+
+6. Termination. This license ends automatically if you breach it. On termination, you must stop
+   using the Software and delete your copies.
+
+7. No warranty. The Software is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a particular purpose and
+   non-infringement.
+
+8. Limitation of liability. To the maximum extent permitted by law, Supscale shall not be liable
+   for any indirect, incidental, special or consequential damages, or any loss of data, profits or
+   business, arising out of or related to the Software.
+
+9. Governing law. These terms are governed by French law. The courts of Supscale's registered
+   office have exclusive jurisdiction, subject to mandatory provisions protecting consumers.
+
+Questions: contact@supscale.com
