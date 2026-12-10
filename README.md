@@ -85,7 +85,8 @@ more: the security of the account, the platform administration and payments stay
 if you just ran `sculdoc login` yourself.
 
 Another server: `sculdoc login --url https://sculdoc.example.com`. A CI uses an API key of the organization instead:
-`SCULDOC_URL` and `SCULDOC_API_KEY` in the environment (or `sculdoc login --key sk_…`).
+`SCULDOC_API_KEY` in the environment, with `SCULDOC_URL` for a server other than `https://sculdoc.com` (or
+`sculdoc login --key sk_…`).
 
 ## Commands
 
@@ -130,7 +131,8 @@ command.
 ## MCP server for AI assistants
 
 `sculdoc mcp` serves the Model Context Protocol on stdio, with the credentials of the CLI (`sculdoc login`, or
-`SCULDOC_URL` with `SCULDOC_API_KEY` or `SCULDOC_TOKEN`; `SCULDOC_ORGANIZATION`), read again at each call.
+`SCULDOC_API_KEY` or `SCULDOC_TOKEN`, `SCULDOC_URL` for another server; `SCULDOC_ORGANIZATION`), read again at each
+call.
 
 ```bash
 claude mcp add sculdoc -- npx -y @supscale/sculdoc-cli mcp        # Claude Code
@@ -177,8 +179,8 @@ operations (`src/ops`): same calls, same checks.
   `sculdoc template preview` check them against the real engine before anything is published.
 - Sign-in in two steps: `sculdoc login --no-wait --json` returns `{ userCode, verificationUri }` at once; once the
   user has approved it, `sculdoc login --resume` receives the token.
-- In a sandbox: `SCULDOC_URL` with `SCULDOC_TOKEN` (a token of the CLI) or `SCULDOC_API_KEY`, and
-  `SCULDOC_ORGANIZATION`.
+- In a sandbox: `SCULDOC_TOKEN` (a token of the CLI) or `SCULDOC_API_KEY`, and `SCULDOC_ORGANIZATION`;
+  `SCULDOC_URL` only for a server other than `https://sculdoc.com`.
 
 | Exit code | Meaning |
 |---|---|
@@ -225,9 +227,10 @@ but not the fonts, which would change the fonts of every draft of the organizati
 ```yaml
 - run: npx @supscale/sculdoc-cli template sync templates/certificate
   env:
-      SCULDOC_URL: ${{ vars.SCULDOC_URL }}
       SCULDOC_API_KEY: ${{ secrets.SCULDOC_PUBLISH_KEY }}
 ```
+
+`SCULDOC_URL` (default `https://sculdoc.com`) points to another server.
 
 Without `--changelog`, `sync` publishes with the changelog `Published from commit <sha>` (`GITHUB_SHA`, or
 `CI_COMMIT_SHA` on GitLab). On GitHub, the action [`Supscale/sculdoc-publish-action@v1`](https://github.com/Supscale/sculdoc-publish-action) also comments the dry run on

@@ -1,5 +1,11 @@
 # @supscale/sculdoc-cli
 
+## 0.3.1
+
+### Patch Changes
+
+- 743d89d: `SCULDOC_API_KEY` (or `SCULDOC_TOKEN`) alone now signs in against `https://sculdoc.com`, as the help said: `SCULDOC_URL` is needed only for another server. The MCP server (`sculdoc mcp`) follows the same rule.
+
 ## 0.3.0
 
 ### Minor Changes
