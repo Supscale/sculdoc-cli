@@ -1,5 +1,12 @@
 # @supscale/sculdoc-cli
 
+## 0.3.2
+
+### Patch Changes
+
+- 793a116: `sculdoc mcp` now runs on version 2 of the official MCP SDK and speaks the 2026-07-28 revision of the protocol (no handshake, confirmations of the user as input requests) as well as the 2025 revisions. New tool `get_import`: the state of an import started by `import_document`. The tools of the MCP server are shared with the hosted server of Sculdoc.
+- 9f07fb1: Requires `zod` 4.6.7 or later, past the security advisory reported against earlier 4.6 releases. Dependencies of the CLI are otherwise unchanged.
+
 ## 0.3.1
 
 ### Patch Changes
